@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
-  "name": "zark",
-  "displayName": "Zark",
+  "name": "zark-lab",
+  "displayName": "Zark Lab",
   "version": "1.0.0",
   "description": "Learn, Play & Create. Swap the endless scroll for stories, movies and games your family makes with AI.",
   "author": {

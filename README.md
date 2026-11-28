@@ -25,7 +25,7 @@ account) plus skills that help Claude use it. Install it in Claude Code:
 
 ```bash
 claude plugin marketplace add Zarklab-AI/zark-mcp
-claude plugin install zark@zark
+claude plugin install zark-lab@zark
 ```
 
 ## CLI
