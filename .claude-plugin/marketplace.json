@@ -7,7 +7,7 @@
   },
   "plugins": [
     {
-      "name": "zark",
+      "name": "zark-lab",
       "source": "./plugins/zark",
       "description": "Learn, Play & Create. Swap the endless scroll for stories, movies and games your family makes with AI."
     }
